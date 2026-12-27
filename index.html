@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bayolt | Research. Intelligence. Technology. Creativity.</title>
+<meta name="description" content="Bayolt is a creative and analytics studio in Coimbatore: research, data and AI, strategy, websites, branding, motion graphics, 3D and UI/UX.">
+<meta name="theme-color" content="#0E0A0B">
+<meta property="og:title" content="Bayolt | Turning Ideas Into Impact">
+<meta property="og:description" content="One brand. Endless possibilities.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-research" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l5 5M7.5 12.5v-2M10.500 12.500V7.500M13.5 12.5V9.5"/></symbol>
+  <symbol id="i-data" viewBox="0 0 24 24"><path d="M3 21h18M6 21v-6M11 21v-9M16 21v-12M4 10l5-4 4 2 7-6M15 2h5v5"/></symbol>
+  <symbol id="i-strategy" viewBox="0 0 24 24"><path d="M7 21h11M8 18h9c1-9-2-13-8-14V2L7 5c-2 2-3 5-4 7l2 2 6-3c0 3-3 4-3 7z"/></symbol>
+  <symbol id="i-digital" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M9 7.500L6.500 10 9 12.500M15 7.500l2.500 2.500-2.500 2.500"/></symbol>
+  <symbol id="i-brand" viewBox="0 0 24 24"><path d="M12 3l6 9-3 7H9l-3-7zM12 3v8M9 19v3h6v-3"/><circle cx="12" cy="12.500" r="1.500"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></symbol>
+  <symbol id="i-ux" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18M9 8v13M12 12h6M12 16h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a12 12 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 21l1.700-5A8.500 8.500 0 1112 20.500a9 9 0 01-4-1zM9 8c0 4 3 7 7 7l1-2-3-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1-1-3z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></symbol>
+</svg>
+
+<div id="loader" aria-hidden="true">
+  <div class="chev-load"><i></i><i></i><i></i></div>
+  <img src="assets/img/logo-white.svg" alt="">
+  <span class="bar"><b></b></span>
+</div>
+
+<div id="progress"></div>
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#home" class="brand" aria-label="Bayolt home"><img src="assets/img/logo.svg" alt="Bayolt" width="130" height="38"></a>
+  <nav id="menu">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#industries">Industries</a>
+    <a href="#studio">3D Studio</a>
+    <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="btn btn-red">Start a project</a>
+  </nav>
+  <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <p class="kicker">Introducing Bayolt · Coimbatore</p>
+    <h1>
+      <span class="line"><span>Research.</span></span>
+      <span class="line"><span>Intelligence.</span></span>
+      <span class="line"><span>Technology.</span></span>
+      <span class="line"><span class="red">Creativity.</span></span>
+    </h1>
+    <p class="lead">One brand. Endless possibilities. We help businesses understand markets, make smarter decisions, build digital experiences and create impactful stories.</p>
+    <p class="typing">We build <strong id="rotator">websites that book customers</strong></p>
+    <div class="cta">
+      <a class="btn btn-red magnetic" href="#contact">Start a project</a>
+      <a class="btn btn-line magnetic" href="#industries">See our work</a>
+    </div>
+  </div>
+  <div class="orb-wrap">
+    <div class="orbit o1"><span>Data &amp; AI</span><span>3D</span></div>
+    <div class="orbit o2"><span>Web</span><span>Branding</span><span>Motion</span></div>
+    <div class="orb"><img src="assets/img/logo.svg" alt="Bayolt"></div>
+    <p class="tag">Turning Ideas Into <b>Impact.</b></p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Market Research</span><span>Power BI Dashboards</span><span>AI &amp; Automation</span><span>Websites</span><span>Web Apps</span><span>Brand Identity</span><span>Motion Graphics</span><span>3D Visualisation</span><span>UI/UX Design</span><span>Growth Strategy</span>
+</div></div>
+
+<section id="about" class="sec">
+  <div class="about-grid reveal">
+    <h2>One studio for the <span class="red">thinking</span> and the <span class="red">making</span>.</h2>
+    <p>Most businesses hire one team for research, another for their website and a third for visuals. Bayolt puts analysts and creators under one roof, so your numbers shape your design and your design moves your numbers.</p>
+  </div>
+  <div class="pillars">
+    <article class="pillar reveal"><b>Understand</b><p>Markets, competitors and customers, studied before anything gets built.</p></article>
+    <article class="pillar reveal"><b>Decide</b><p>Dashboards and plain-language insight, so the next step is clear.</p></article>
+    <article class="pillar reveal"><b>Build</b><p>Websites, apps and systems that take enquiries and bookings.</p></article>
+    <article class="pillar reveal"><b>Tell</b><p>Brand, motion and 3D that make people stop and look.</p></article>
+  </div>
+</section>
+
+<section id="services" class="sec dark">
+  <header class="head reveal"><h2>What we do</h2><p>Eight services. Tap or hover a card for details.</p></header>
+  <div class="services">
+    <article class="card reveal" tabindex="0"><svg><use href="#i-research"/></svg><h3>Research &amp; Intelligence</h3><p>Market research, industry insights and competitive intelligence.</p><ul><li>Market sizing &amp; trends</li><li>Competitor tracking</li><li>Industry reports</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-data"/></svg><h3>Data, Analytics &amp; AI</h3><p>Data analytics, Power BI dashboards, AI solutions and automation.</p><ul><li>Power BI &amp; Tableau</li><li>SQL, Python, Excel VBA</li><li>Workflow automation</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-strategy"/></svg><h3>Strategy &amp; Consulting</h3><p>Business strategy, market entry, growth strategy and advisory.</p><ul><li>Go-to-market plans</li><li>Growth roadmaps</li><li>Advisory sessions</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-digital"/></svg><h3>Digital &amp; Technology</h3><p>Website development, web applications and digital solutions.</p><ul><li>Business websites</li><li>Booking &amp; admin portals</li><li>WhatsApp integration</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-brand"/></svg><h3>Branding &amp; Design</h3><p>Logo, brand identity, packaging, social media and marketing collateral.</p><ul><li>Logo &amp; identity kit</li><li>Packaging design</li><li>Social creatives</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-video"/></svg><h3>Video &amp; Motion Graphics</h3><p>Video editing, motion graphics, explainers and visual storytelling.</p><ul><li>Reels &amp; promos</li><li>Explainer videos</li><li>After Effects animation</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-cube"/></svg><h3>3D &amp; Animation</h3><p>3D modelling, product visualisation, animation and architectural visuals.</p><ul><li>Blender product renders</li><li>Jewellery visuals</li><li>Walkthroughs</li></ul></article>
+    <article class="card reveal" tabindex="0"><svg><use href="#i-ux"/></svg><h3>UI/UX &amp; Experience</h3><p>UI/UX design, wireframing, prototyping and design systems.</p><ul><li>User flows</li><li>Clickable prototypes</li><li>Design systems</li></ul></article>
+  </div>
+</section>
+
+<section id="industries" class="sec">
+  <header class="head reveal"><h2>Built for your kind of business</h2><p>Pick an industry to see the website, dashboard and tracker we set up for it.</p></header>
+  <div class="tabs reveal" role="tablist">
+    <button role="tab" aria-selected="true" data-k="clinic">Clinics</button>
+    <button role="tab" aria-selected="false" data-k="gym">Gyms</button>
+    <button role="tab" aria-selected="false" data-k="bridal">Bridal &amp; Beauty</button>
+    <button role="tab" aria-selected="false" data-k="wedding">Weddings &amp; Events</button>
+  </div>
+  <div class="ind reveal">
+    <div class="ind-photo"><img id="indPhoto" src="assets/img/ind-clinic.webp" alt="Doctor at a clinic"></div>
+    <div class="ind-info">
+      <h3 id="indTitle">Clinics &amp; Healthcare</h3>
+      <p id="indTag">Turn visitors into patients with smart healthcare solutions.</p>
+      <ul id="indList" class="ticks"></ul>
+    </div>
+    <div class="phone" aria-label="WhatsApp assistant preview">
+      <div class="ph-top"><img src="assets/img/mark-white.svg" alt=""><span id="chatName">Bayolt Clinic</span></div>
+      <div class="chat" id="chat"></div>
+    </div>
+  </div>
+  <figure class="laptop reveal tilt">
+    <div class="screen"><img id="indDash" src="assets/img/dash-clinic.webp" alt="Sample clinic dashboard" loading="lazy"></div>
+    <div class="base"></div>
+    <figcaption>Sample dashboard with demo data. Click to enlarge.</figcaption>
+  </figure>
+  <p class="also reveal">We also design for <b>jewellery brands</b>, <b>textile exporters</b> and <b>local MSMEs</b>.</p>
+</section>
+
+<section id="journey" class="sec blush">
+  <header class="head reveal"><h2>No enquiry gets forgotten</h2><p>Every lead moves through a clear tracker, with reminders for the next follow-up.</p></header>
+  <ol class="pipe reveal" id="pipe">
+    <li><b>New</b><small>Enquiry arrives from your site or WhatsApp</small></li>
+    <li><b>Contacted</b><small>Instant reply goes out</small></li>
+    <li><b>Interested</b><small>Details and portfolio shared</small></li>
+    <li><b>Demo</b><small>Visit, trial or consultation</small></li>
+    <li><b>Won</b><small>Customer booked, reminders set</small></li>
+  </ol>
+  <div class="features">
+    <span class="reveal">Enquiry forms</span><span class="reveal">WhatsApp click-to-chat</span><span class="reveal">AI assistant</span><span class="reveal">Online booking</span><span class="reveal">Automated reminders</span><span class="reveal">Portfolio gallery</span><span class="reveal">Member &amp; patient records</span><span class="reveal">Quotation PDFs</span><span class="reveal">QR check-in</span><span class="reveal">Vendor management</span>
+  </div>
+</section>
+
+<section id="studio" class="sec dark studio">
+  <div class="reveal">
+    <h2>3D &amp; motion is our <span class="red">edge</span></h2>
+    <p>Blender renders and After Effects motion that show your product before the camera ever does. Perfect for jewellery, packaging, products and architecture.</p>
+    <p class="hint">Drag the shape to spin it.</p>
+    <a class="btn btn-red magnetic" href="#contact">Ask for a demo render</a>
+  </div>
+  <canvas id="gem" aria-label="Interactive 3D shape"></canvas>
+</section>
+
+<section id="process" class="sec">
+  <header class="head reveal"><h2>How a project runs</h2></header>
+  <ol class="steps">
+    <li class="reveal"><h3>Discover</h3><p>A short call about your business, customers and goals.</p></li>
+    <li class="reveal"><h3>Research</h3><p>We look at your market and competitors.</p></li>
+    <li class="reveal"><h3>Design</h3><p>You see the look and flow before we build.</p></li>
+    <li class="reveal"><h3>Build</h3><p>Website, dashboard or visuals, shared in stages.</p></li>
+    <li class="reveal"><h3>Grow</h3><p>Launch, measure, follow up and improve.</p></li>
+  </ol>
+  <div class="tools reveal">
+    <span>Power BI</span><span>SQL</span><span>Tableau</span><span>Python</span><span>Excel VBA</span><span>Blender 3D</span><span>After Effects</span><span>Photoshop</span><span>Illustrator</span><span>Maya</span>
+  </div>
+</section>
+
+<section id="faq" class="sec blush">
+  <header class="head reveal"><h2>Questions we get</h2></header>
+  <div class="faq">
+    <details class="reveal"><summary>Do you only work with businesses in Coimbatore?</summary><p>We are based in Coimbatore and take on projects online from anywhere.</p></details>
+    <details class="reveal"><summary>Can I take just one service?</summary><p>Yes. Start with a logo, a website or a dashboard and add more later.</p></details>
+    <details class="reveal"><summary>Will my website work on mobile?</summary><p>Yes. Every site is designed for phones, tablets and computers.</p></details>
+    <details class="reveal"><summary>What do you need from me to start?</summary><p>Your business name, what you sell, your logo if you have one, and a few photos.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="sec dark">
+  <div class="contact">
+    <div class="reveal">
+      <h2>Let's turn your idea into <span class="red">impact.</span></h2>
+      <p>Tell us what you need. The form opens WhatsApp with your message ready to send.</p>
+      <a class="line-link" href="tel:+919342458477"><svg><use href="#i-phone"/></svg>+91 93424 58477</a>
+      <a class="line-link" href="https://wa.me/919342458477" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Chat on WhatsApp</a>
+      <a class="line-link" href="https://www.instagram.com/bayolt_/" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg>@bayolt_</a>
+    </div>
+    <form id="form" class="reveal">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Phone number<input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,15}" title="10 to 15 digits"></label>
+      <label>I need<select name="service">
+        <option>A website</option><option>Data dashboard / AI</option><option>Branding &amp; design</option><option>Video / motion graphics</option><option>3D visuals</option><option>UI/UX design</option><option>Market research</option><option>Business strategy</option>
+      </select></label>
+      <label>Message<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn btn-red magnetic">Send on WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="assets/img/logo-white.svg" alt="Bayolt" class="foot-logo">
+  <p>Research. Intelligence. Technology. Creativity.</p>
+  <p><a href="tel:+919342458477">+91 93424 58477</a> · <a href="https://www.instagram.com/bayolt_/" target="_blank" rel="noopener">Instagram</a> · Coimbatore, Tamil Nadu</p>
+  <p class="small">© <span id="year"></span> Bayolt. Turning Ideas Into Impact.</p>
+</footer>
+
+<a class="fab" href="https://wa.me/919342458477" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-chat"/></svg></a>
+<nav class="dock" aria-label="Quick contact">
+  <a href="tel:+919342458477"><svg><use href="#i-phone"/></svg>Call</a>
+  <a href="https://wa.me/919342458477" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>WhatsApp</a>
+  <a href="https://www.instagram.com/bayolt_/" target="_blank" rel="noopener"><svg><use href="#i-insta"/></svg>Instagram</a>
+</nav>
+
+<dialog id="zoom"><button aria-label="Close">×</button><div><img alt=""></div></dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
